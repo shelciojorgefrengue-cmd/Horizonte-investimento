@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+
+<html lang="pt"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ações - Horizonte Investimento</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Montserrat:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#f7fafc",
+                        "inverse-on-surface": "#eef1f3",
+                        "on-secondary-fixed-variant": "#005312",
+                        "secondary-fixed": "#a3f69c",
+                        "primary-fixed-dim": "#aec7f6",
+                        "surface-container-high": "#e5e9eb",
+                        "on-secondary-container": "#217128",
+                        "surface-container": "#ebeef0",
+                        "on-surface": "#181c1e",
+                        "surface-bright": "#f7fafc",
+                        "on-tertiary-fixed-variant": "#643f00",
+                        "secondary": "#1b6d24",
+                        "surface-container-lowest": "#ffffff",
+                        "on-background": "#181c1e",
+                        "error": "#ba1a1a",
+                        "on-primary-container": "#708ab5",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-container": "#bc7b00",
+                        "primary-fixed": "#d6e3ff",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb957",
+                        "secondary-fixed-dim": "#88d982",
+                        "surface-dim": "#d7dadc",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e0e3e5",
+                        "surface": "#f7fafc",
+                        "on-secondary-fixed": "#002204",
+                        "tertiary": "#130800",
+                        "tertiary-fixed": "#ffddb5",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-primary-fixed": "#001b3d",
+                        "secondary-container": "#a0f399",
+                        "on-primary-fixed-variant": "#2d476f",
+                        "on-tertiary": "#ffffff",
+                        "primary": "#000a1e",
+                        "inverse-primary": "#aec7f6",
+                        "inverse-surface": "#2d3133",
+                        "tertiary-container": "#311d00",
+                        "surface-container-low": "#f1f4f6",
+                        "outline-variant": "#c4c6cf",
+                        "primary-container": "#002147",
+                        "error-container": "#ffdad6",
+                        "on-surface-variant": "#44474e",
+                        "on-primary": "#ffffff",
+                        "outline": "#74777f",
+                        "surface-tint": "#465f88",
+                        "on-tertiary-fixed": "#2a1800"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "xl": "80px",
+                        "lg": "48px",
+                        "container-max": "1280px",
+                        "xs": "4px",
+                        "md": "24px",
+                        "sm": "12px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Montserrat"],
+                        "title-md": ["Montserrat"],
+                        "headline-lg-mobile": ["Montserrat"],
+                        "disclaimer": ["Inter"],
+                        "headline-lg": ["Montserrat"],
+                        "label-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "title-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "disclaimer": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "label-sm": ["13px", { "lineHeight": "16px", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-primary text-primary dark:text-inverse-primary font-body-md text-body-md w-full top-0 sticky border-b border-outline-variant dark:border-primary-container shadow-sm z-50">
+<div class="max-w-container-max mx-auto flex items-center justify-between px-gutter py-4">
+<div class="font-display-lg text-headline-lg text-primary dark:text-on-primary">
+                Horizonte Investimento
+            </div>
+<nav class="hidden md:flex space-x-6">
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:bg-surface-container-low transition-all duration-200 px-3 py-2 rounded-lg" href="#">Home</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 hover:bg-surface-container-low transition-all duration-200 px-3 py-2 rounded-lg" href="#">Ações</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:bg-surface-container-low transition-all duration-200 px-3 py-2 rounded-lg" href="#">Criptomoedas</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:bg-surface-container-low transition-all duration-200 px-3 py-2 rounded-lg" href="#">Sobre Nós</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:bg-surface-container-low transition-all duration-200 px-3 py-2 rounded-lg" href="#">Contato</a>
+</nav>
+<div class="flex items-center space-x-4">
+<div class="hidden md:block relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 transform -translate-y-1/2 text-outline">search</span>
+<input class="pl-10 pr-4 py-2 border border-outline-variant rounded-full focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary bg-surface-container-lowest text-on-surface" placeholder="Buscar..." type="text"/>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-sm active:scale-95 transition-transform hover:bg-primary/90">
+                    Investir agora
+                </button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-gutter py-xl">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg items-center">
+<div>
+<h1 class="font-display-lg text-display-lg text-primary mb-6">Invista no Crescimento de Moçambique</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+                        Compreenda o mercado de ações e participe ativamente da economia através da Bolsa de Valores de Moçambique (BVM). Construa um portfólio sólido para o seu futuro.
+                    </p>
+<a class="inline-flex items-center justify-center bg-primary text-on-primary px-8 py-4 rounded-lg font-label-sm hover:bg-primary/90 transition-colors" href="#corretoras">
+                        Investir agora
+                        <span class="material-symbols-outlined ml-2">arrow_forward</span>
+</a>
+</div>
+<div class="relative h-96 rounded-xl overflow-hidden shadow-sm border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A modern, high-contrast digital illustration of a stock market growth chart soaring upwards, set against a pristine white background. The chart line is a vibrant, optimistic forest green (#1b6d24), cutting through a subtle, glowing data grid. In the foreground, sleek, semi-transparent glassmorphic panels display abstract financial metrics and positive percentages. The lighting is bright and clean, casting soft ambient shadows that give depth to the floating elements, embodying a professional, growth-oriented fintech aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuVawqgJlDlThZ10EBOSOQvhey3F83rWdeDYK6omjdCOoT9iLRmkULNZWyFg8VEPoJW9dywN-aML91BXJUYWD5oVuQ6Ni73sHEnPConhpQTT5PuZFs7waVUXu0EmByJBeMCUguQpRVp6I9jCTRnUz0FFMJE7S-iVY7sooOleLBUt-fW7H9Pwru4L6kSDEDbVh9fltK40L_sbnKUx88BYq7YfSNDa_TRzhP3Pnln_3oyo6yyG7l_YSt"/>
+</div>
+</div>
+</section>
+<!-- O que são Ações & BVM -->
+<section class="bg-surface-container-low py-xl">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-12">
+<h2 class="font-title-md text-headline-lg text-primary mb-4">Entenda o Mercado</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">
+                        Desmistificando os conceitos fundamentais para que possa investir com confiança e segurança.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Card: O que são ações -->
+<div class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant shadow-sm hover:shadow-md transition-shadow">
+<div class="w-12 h-12 bg-primary-fixed rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-2xl">pie_chart</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-4">O que são Ações?</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                            Ao comprar uma ação, está a adquirir uma pequena "fatia" de uma empresa. Torna-se sócio e passa a ter o direito de participar nos lucros (através de dividendos) e beneficiar da valorização da empresa ao longo do tempo.
+                        </p>
+<div class="bg-surface p-4 rounded-lg border-l-4 border-secondary flex items-start">
+<span class="material-symbols-outlined text-secondary mr-3 mt-1">trending_up</span>
+<div>
+<span class="font-label-sm text-label-sm text-secondary block mb-1">Potencial de Crescimento</span>
+<span class="font-disclaimer text-disclaimer text-on-surface-variant">Historicamente, as ações oferecem retornos superiores a outras opções de poupança a longo prazo.</span>
+</div>
+</div>
+</div>
+<!-- Card: BVM -->
+<div class="bg-surface-container-lowest p-8 rounded-xl border border-outline-variant shadow-sm hover:shadow-md transition-shadow">
+<div class="w-12 h-12 bg-primary-fixed rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-2xl">account_balance</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-4">Bolsa de Valores de Moçambique (BVM)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                            A BVM é o mercado oficial e regulado onde as ações de empresas moçambicanas são compradas e vendidas. É um ambiente seguro, transparente e vital para o desenvolvimento económico do país.
+                        </p>
+<div class="bg-surface p-4 rounded-lg border-l-4 border-primary flex items-start">
+<span class="material-symbols-outlined text-primary mr-3 mt-1">verified_user</span>
+<div>
+<span class="font-label-sm text-label-sm text-primary block mb-1">Mercado Regulado</span>
+<span class="font-disclaimer text-disclaimer text-on-surface-variant">Transações seguras e fiscalizadas pelas autoridades financeiras competentes.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section (Corretoras) -->
+<section class="max-w-container-max mx-auto px-gutter py-xl" id="corretoras">
+<div class="bg-primary text-on-primary rounded-2xl p-12 text-center relative overflow-hidden">
+<div class="relative z-10">
+<h2 class="font-title-md text-headline-lg mb-4">Pronto para dar o primeiro passo?</h2>
+<p class="font-body-md text-body-md text-inverse-primary max-w-2xl mx-auto mb-8">
+                        Para investir na BVM, precisa de abrir conta num intermediário financeiro autorizado (Bancos ou Corretoras). Nós redirecionamos-lhe para os parceiros mais fiáveis.
+                    </p>
+<button class="bg-secondary text-on-secondary px-8 py-4 rounded-lg font-label-sm text-title-md hover:bg-secondary/90 transition-colors shadow-sm inline-flex items-center">
+                        Investir através de Corretora Parceira
+                        <span class="material-symbols-outlined ml-2">open_in_new</span>
+</button>
+<div class="mt-8 flex justify-center items-center gap-2 text-inverse-primary bg-primary-container/50 inline-flex px-4 py-2 rounded-full border border-primary-fixed-dim/30 mx-auto">
+<span class="material-symbols-outlined text-sm">info</span>
+<span class="font-disclaimer text-disclaimer">O investimento em ações envolve riscos. O capital não é garantido.</span>
+</div>
+</div>
+<!-- Decorative background elements -->
+<div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 rounded-full bg-primary-fixed-dim opacity-10"></div>
+<div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-secondary-fixed opacity-10"></div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-primary text-primary dark:text-inverse-primary font-disclaimer text-disclaimer w-full mt-auto border-t border-outline-variant">
+<div class="max-w-container-max mx-auto px-gutter py-lg flex flex-col gap-md text-center transition-opacity duration-300">
+<div class="font-display-lg text-title-md text-primary dark:text-on-primary mb-4">
+                Horizonte Investimento
+            </div>
+<div class="flex flex-wrap justify-center gap-6 mb-4">
+<a class="text-on-surface-variant hover:text-secondary hover:underline decoration-secondary transition-colors" href="#">Termos de Uso</a>
+<a class="text-on-surface-variant hover:text-secondary hover:underline decoration-secondary transition-colors" href="#">Política de Privacidade</a>
+<a class="text-on-surface-variant hover:text-secondary hover:underline decoration-secondary transition-colors" href="#">Licenças</a>
+</div>
+<div class="text-on-surface-variant">
+                © 2024 Horizonte Investimento. Todos os direitos reservados.
+            </div>
+</div>
+</footer>
+</body></html>
